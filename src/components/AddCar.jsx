@@ -1,5 +1,6 @@
 import axios from 'axios'
 import React, { useState } from 'react'
+import NavigationBar from './NavigationBar'
 
 const AddCar = () => {
       const [input,changeInput]=useState(
@@ -26,7 +27,7 @@ const readValue = () => {
     axios.post("https://host-demo-app.onrender.com/api/add-car", input)
         .then((response) => {
             console.log(response.data);
-            alert("Donor added successfully");
+            alert("Car added successfully");
         })
         .catch((error) => {
             console.error("Error adding donor", error);
@@ -35,6 +36,7 @@ const readValue = () => {
 
   return (
     <div>
+        <NavigationBar/>
         <div className="container">
            <h2 className="heading">
     <i className="bi bi-heart-pulse-fill me-2"></i>
@@ -96,7 +98,7 @@ const readValue = () => {
                         <div className="col col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12">
                              <label htmlFor="" className="form-label text-light"><b>Availability_status
 </b></label>
-                            <input type="date" className="form-control" name="availability_status" value={input.availability_status} placeholder="Enter availability_status" onChange={inputHandler}/>
+                            <input type="text" className="form-control" name="availability_status" value={input.availability_status} placeholder="Enter availability_status" onChange={inputHandler}/>
                         </div>
                         
                         <div className="col col-12 col-sm-6 col-md-6 col-lg-6 col-xl-6 col-xxl-6">
