@@ -21,7 +21,7 @@ const HomePage = () => {
           interface.
         </p>
           <div className="mt-4">
-              <Link to="/add"><button className="btn btn-info btn-lg me-3">
+              <Link to="/"><button className="btn btn-info btn-lg me-3">
                 Get Started
               </button></Link>
 
