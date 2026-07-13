@@ -1,0 +1,146 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #0f172a, #1e3a8a, #2563eb);
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+.container {
+    padding: 40px 20px;
+}
+
+
+.heading {
+    color: #ffffff;
+    text-align: center;
+    font-size: 2.3rem;
+    font-weight: 700;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+
+
+.card {
+    max-width: 900px;
+    margin: auto;
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border-radius: 25px;
+    border: 1px solid rgba(255,255,255,0.2);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+}
+
+
+.card-body {
+    padding: 40px;
+}
+
+
+.form-label {
+    color: #ffffff !important;
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+
+.form-control {
+    height: 52px;
+    border-radius: 12px;
+    border: none;
+    background: rgba(255,255,255,0.18);
+    color: white;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+.form-control::placeholder {
+    color: rgba(255,255,255,0.7);
+}
+
+.form-control:focus {
+    background: rgba(255,255,255,0.25);
+    color: white;
+    border: 2px solid #38bdf8;
+    box-shadow: 0 0 15px rgba(56,189,248,0.5);
+    outline: none;
+}
+
+
+input[type="date"],
+input[type="number"] {
+    color: white;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: invert(1);
+    cursor: pointer;
+}
+
+
+.btn-submit {
+    width: 100%;
+    height: 52px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #06b6d4, #2563eb);
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    transition: 0.4s;
+    margin-top: 10px;
+}
+
+.btn-submit:hover {
+    background: linear-gradient(135deg, #2563eb, #06b6d4);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(37,99,235,0.5);
+}
+
+
+.row.g-4 > div {
+    margin-bottom: 5px;
+}
+
+
+@media (max-width:768px) {
+
+    .container {
+        padding: 20px 10px;
+    }
+
+    .card {
+        border-radius: 18px;
+    }
+
+    .card-body {
+        padding: 25px;
+    }
+
+    .heading {
+        font-size: 1.8rem;
+    }
+
+    .form-control {
+        height: 48px;
+    }
+
+    .btn-submit {
+        height: 48px;
+        font-size: 16px;
+    }
+}
+
+@media (max-width:576px) {
+
+    .heading {
+        font-size: 1.5rem;
+    }
+
+    .card-body {
+        padding: 20px;
+    }
+}
